@@ -1,0 +1,13 @@
+.card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 6px;
+  margin: 10px;
+  background: #f9f9f9;
+  width: 200px;
+  text-align: center;
+}
+
+.card:hover {
+  background: #e3e3e3;
+}
